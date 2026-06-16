@@ -1,0 +1,13 @@
+# R
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+
+# renv (keep renv.lock, ignore the library)
+renv/library/
+renv/python/
+renv/staging/
+
+# Data
+data/
